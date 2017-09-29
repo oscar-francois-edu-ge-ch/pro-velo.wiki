@@ -4,8 +4,13 @@ From windows:
 Pre-requesites:
 ---------------
 
+Download latest version of selenium standalone server:
+  http://www.seleniumhq.org/download/
 Download latest selenium driver for firefox:
   https://github.com/mozilla/geckodriver/releases
+
+
+
 
 launch cmd
 
